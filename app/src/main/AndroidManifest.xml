@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HomeRental"
+        tools:targetApi="31">
+        <activity
+            android:name=".map"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6b_Shr_N"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6b_Shr_k"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6b_clg"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6b_ashok"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6b_hiravadi"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6b_Mnaka"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6b_gangapur"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivityB_panchvati"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6Shr_N"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6Shr_k"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6ind"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6cbs"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6hira"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6ask"
+            android:exported="false" />
+        <activity
+            android:name=".login2"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6clg"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6gr"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6mbn"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity5B"
+            android:exported="false" />
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyAQ8Iq1jg-4wIwomYG0T9r3tQ_p6FNg3Pw" />
+
+        <activity
+            android:name=".MainActivity7"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity6"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity5"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity4"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity3"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity2"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
